@@ -25,7 +25,7 @@ export const CLIENT = {
   webhookUrl: "",
   captureUrl: "",
   whatsappUrl:
-    "https://wa.me/5531971666098?text=Ol%C3%A1,%20gostaria%20de%20falar%20com%20a%20Mabi%20da%20Propl%C3%A1stica",
+    "https://wa.me/5531971666098?text=Ol%C3%A1,%20gostaria%20de%20falar%20com%20a%20Mabi%20da%20Propl%C3%A1stica%20%28ref%3A%20site-Grow%29",
   location: "Funcionários | BH",
   hero: {
     eyebrow: "Sem cortes, sem internação, sem cicatriz",
