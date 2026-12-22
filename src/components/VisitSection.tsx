@@ -22,7 +22,7 @@ export default function VisitSection() {
     setScrollSnaps(emblaApi.scrollSnapList());
     emblaApi.on('select', onSelect);
     onSelect();
-    return () => { emblaApi.off('select', onSelect); };
+    return () => emblaApi.off('select', onSelect);
   }, [emblaApi, onSelect]);
 
   return (
